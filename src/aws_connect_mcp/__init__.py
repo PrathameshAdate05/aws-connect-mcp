@@ -1,0 +1,1 @@
+"""AWS Connect MCP Server."""
